@@ -26,3 +26,5 @@ Studio Ghibli
 
 [Requirement]
 Blank conversation bubble
+
+[Previous_pages]
